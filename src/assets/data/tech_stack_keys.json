@@ -1,0 +1,3203 @@
+[
+  {
+    "label": "1C-Bitrix"
+  },
+  {
+    "label": "3dCart"
+  },
+  {
+    "label": "A-Frame"
+  },
+  {
+    "label": "AD EBiS"
+  },
+  {
+    "label": "AMPcms"
+  },
+  {
+    "label": "AOLserver"
+  },
+  {
+    "label": "AT Internet Analyzer"
+  },
+  {
+    "label": "AT Internet XiTi"
+  },
+  {
+    "label": "AWStats"
+  },
+  {
+    "label": "Accelerated Mobile Pages"
+  },
+  {
+    "label": "Accessible Portal"
+  },
+  {
+    "label": "Acquia Cloud"
+  },
+  {
+    "label": "Act-On"
+  },
+  {
+    "label": "AdInfinity"
+  },
+  {
+    "label": "AdRiver"
+  },
+  {
+    "label": "AdRoll"
+  },
+  {
+    "label": "Adcash"
+  },
+  {
+    "label": "AddShoppers"
+  },
+  {
+    "label": "AddThis"
+  },
+  {
+    "label": "AddToAny"
+  },
+  {
+    "label": "Adminer"
+  },
+  {
+    "label": "Adnegah"
+  },
+  {
+    "label": "Adobe ColdFusion"
+  },
+  {
+    "label": "Adobe DTM"
+  },
+  {
+    "label": "Adobe Experience Manager"
+  },
+  {
+    "label": "Adobe GoLive"
+  },
+  {
+    "label": "Adobe Muse"
+  },
+  {
+    "label": "Adobe RoboHelp"
+  },
+  {
+    "label": "ADPLAN"
+  },
+  {
+    "label": "Advanced Web Stats"
+  },
+  {
+    "label": "Advert Stream"
+  },
+  {
+    "label": "Adyen"
+  },
+  {
+    "label": "Adzerk"
+  },
+  {
+    "label": "Aegea"
+  },
+  {
+    "label": "Afosto"
+  },
+  {
+    "label": "AfterBuy"
+  },
+  {
+    "label": "Aircall"
+  },
+  {
+    "label": "Airee"
+  },
+  {
+    "label": "Akamai"
+  },
+  {
+    "label": "Akaunting"
+  },
+  {
+    "label": "Akka HTTP"
+  },
+  {
+    "label": "Algolia Realtime Search"
+  },
+  {
+    "label": "All in One SEO Pack"
+  },
+  {
+    "label": "Allegro RomPager"
+  },
+  {
+    "label": "AlloyUI"
+  },
+  {
+    "label": "Amaya"
+  },
+  {
+    "label": "Amazon Cloudfront"
+  },
+  {
+    "label": "Amazon EC2"
+  },
+  {
+    "label": "Amazon S3"
+  },
+  {
+    "label": "Amber"
+  },
+  {
+    "label": "Ametys"
+  },
+  {
+    "label": "Amiro.CMS"
+  },
+  {
+    "label": "Amplitude"
+  },
+  {
+    "label": "Anetwork"
+  },
+  {
+    "label": "Angular"
+  },
+  {
+    "label": "Angular Material"
+  },
+  {
+    "label": "AngularDart"
+  },
+  {
+    "label": "AngularJS"
+  },
+  {
+    "label": "Ant Design"
+  },
+  {
+    "label": "Apache"
+  },
+  {
+    "label": "Apache HBase"
+  },
+  {
+    "label": "Apache Hadoop"
+  },
+  {
+    "label": "Apache JSPWiki"
+  },
+  {
+    "label": "Apache Tomcat"
+  },
+  {
+    "label": "Apache Traffic Server"
+  },
+  {
+    "label": "Apache Wicket"
+  },
+  {
+    "label": "ApexPages"
+  },
+  {
+    "label": "Apostrophe CMS"
+  },
+  {
+    "label": "AppNexus"
+  },
+  {
+    "label": "Appcues"
+  },
+  {
+    "label": "Arastta"
+  },
+  {
+    "label": "Arc Forum"
+  },
+  {
+    "label": "ArcGIS API for JavaScript"
+  },
+  {
+    "label": "Artifactory"
+  },
+  {
+    "label": "Artifactory Web Server"
+  },
+  {
+    "label": "ArvanCloud"
+  },
+  {
+    "label": "AsciiDoc"
+  },
+  {
+    "label": "Asciinema"
+  },
+  {
+    "label": "Atlassian Bitbucket"
+  },
+  {
+    "label": "Atlassian Confluence"
+  },
+  {
+    "label": "Atlassian FishEye"
+  },
+  {
+    "label": "Atlassian Jira"
+  },
+  {
+    "label": "Atlassian Jira Issue Collector"
+  },
+  {
+    "label": "Aurelia"
+  },
+  {
+    "label": "Avangate"
+  },
+  {
+    "label": "Awesomplete"
+  },
+  {
+    "label": "BEM"
+  },
+  {
+    "label": "BIGACE"
+  },
+  {
+    "label": "Bablic"
+  },
+  {
+    "label": "Backbone.js"
+  },
+  {
+    "label": "Backdrop"
+  },
+  {
+    "label": "Backtory"
+  },
+  {
+    "label": "Banshee"
+  },
+  {
+    "label": "BaseHTTP"
+  },
+  {
+    "label": "BigDump"
+  },
+  {
+    "label": "Bigcommerce"
+  },
+  {
+    "label": "Bigware"
+  },
+  {
+    "label": "BittAds"
+  },
+  {
+    "label": "Bizweb"
+  },
+  {
+    "label": "Blade"
+  },
+  {
+    "label": "Blesta"
+  },
+  {
+    "label": "Blip.tv"
+  },
+  {
+    "label": "Blogger"
+  },
+  {
+    "label": "Bluefish"
+  },
+  {
+    "label": "Boa"
+  },
+  {
+    "label": "Boba.js"
+  },
+  {
+    "label": "Bold Chat"
+  },
+  {
+    "label": "BoldGrid"
+  },
+  {
+    "label": "Bolt"
+  },
+  {
+    "label": "Bonfire"
+  },
+  {
+    "label": "Bootstrap"
+  },
+  {
+    "label": "Bootstrap Table"
+  },
+  {
+    "label": "Bounce Exchange"
+  },
+  {
+    "label": "Braintree"
+  },
+  {
+    "label": "Brightspot"
+  },
+  {
+    "label": "BrowserCMS"
+  },
+  {
+    "label": "Bubble"
+  },
+  {
+    "label": "BugSense"
+  },
+  {
+    "label": "BugSnag"
+  },
+  {
+    "label": "Bugzilla"
+  },
+  {
+    "label": "Bulma"
+  },
+  {
+    "label": "Burning Board"
+  },
+  {
+    "label": "Business Catalyst"
+  },
+  {
+    "label": "BuySellAds"
+  },
+  {
+    "label": "C++"
+  },
+  {
+    "label": "CDN77"
+  },
+  {
+    "label": "CFML"
+  },
+  {
+    "label": "CKEditor"
+  },
+  {
+    "label": "CMS Made Simple"
+  },
+  {
+    "label": "CMSimple"
+  },
+  {
+    "label": "CO2Stats"
+  },
+  {
+    "label": "CPG Dragonfly"
+  },
+  {
+    "label": "CS Cart"
+  },
+  {
+    "label": "CacheFly"
+  },
+  {
+    "label": "Caddy"
+  },
+  {
+    "label": "CakePHP"
+  },
+  {
+    "label": "Captch Me"
+  },
+  {
+    "label": "Carbon Ads"
+  },
+  {
+    "label": "Cargo"
+  },
+  {
+    "label": "Catberry.js"
+  },
+  {
+    "label": "CentOS"
+  },
+  {
+    "label": "Chameleon"
+  },
+  {
+    "label": "Chamilo"
+  },
+  {
+    "label": "Chart.js"
+  },
+  {
+    "label": "Chartbeat"
+  },
+  {
+    "label": "Cherokee"
+  },
+  {
+    "label": "CherryPy"
+  },
+  {
+    "label": "Chitika"
+  },
+  {
+    "label": "Ckan"
+  },
+  {
+    "label": "ClickHeat"
+  },
+  {
+    "label": "ClickTale"
+  },
+  {
+    "label": "Clicky"
+  },
+  {
+    "label": "Clientexec"
+  },
+  {
+    "label": "Clipboard.js"
+  },
+  {
+    "label": "CloudCart"
+  },
+  {
+    "label": "CloudFlare"
+  },
+  {
+    "label": "Cloudcoins"
+  },
+  {
+    "label": "Cloudera"
+  },
+  {
+    "label": "Coaster CMS"
+  },
+  {
+    "label": "CodeIgniter"
+  },
+  {
+    "label": "CodeMirror"
+  },
+  {
+    "label": "CoinHive"
+  },
+  {
+    "label": "CoinHive Captcha"
+  },
+  {
+    "label": "Coinhave"
+  },
+  {
+    "label": "Coinimp"
+  },
+  {
+    "label": "Coinlab"
+  },
+  {
+    "label": "ColorMeShop"
+  },
+  {
+    "label": "Comandia"
+  },
+  {
+    "label": "Commerce Server"
+  },
+  {
+    "label": "CompaqHTTPServer"
+  },
+  {
+    "label": "Concrete5"
+  },
+  {
+    "label": "Connect"
+  },
+  {
+    "label": "Contao"
+  },
+  {
+    "label": "Contenido"
+  },
+  {
+    "label": "Contens"
+  },
+  {
+    "label": "ContentBox"
+  },
+  {
+    "label": "Contentful"
+  },
+  {
+    "label": "ConversionLab"
+  },
+  {
+    "label": "Coppermine"
+  },
+  {
+    "label": "Cosmoshop"
+  },
+  {
+    "label": "Cotonti"
+  },
+  {
+    "label": "CouchDB"
+  },
+  {
+    "label": "Cowboy"
+  },
+  {
+    "label": "CppCMS"
+  },
+  {
+    "label": "Craft CMS"
+  },
+  {
+    "label": "Craft Commerce"
+  },
+  {
+    "label": "Crazy Egg"
+  },
+  {
+    "label": "Criteo"
+  },
+  {
+    "label": "Cross Pixel"
+  },
+  {
+    "label": "Crypto-Loot"
+  },
+  {
+    "label": "CubeCart"
+  },
+  {
+    "label": "Cufon"
+  },
+  {
+    "label": "D3"
+  },
+  {
+    "label": "DHTMLX"
+  },
+  {
+    "label": "DM Polopoly"
+  },
+  {
+    "label": "DNN"
+  },
+  {
+    "label": "DTG"
+  },
+  {
+    "label": "Dancer"
+  },
+  {
+    "label": "Danneo CMS"
+  },
+  {
+    "label": "Dart"
+  },
+  {
+    "label": "Darwin"
+  },
+  {
+    "label": "DataLife Engine"
+  },
+  {
+    "label": "DataTables"
+  },
+  {
+    "label": "Debian"
+  },
+  {
+    "label": "DedeCMS"
+  },
+  {
+    "label": "DirectAdmin"
+  },
+  {
+    "label": "Discourse"
+  },
+  {
+    "label": "Discuz! X"
+  },
+  {
+    "label": "Disqus"
+  },
+  {
+    "label": "Django"
+  },
+  {
+    "label": "Django CMS"
+  },
+  {
+    "label": "Docusaurus"
+  },
+  {
+    "label": "Dojo"
+  },
+  {
+    "label": "Dokeos"
+  },
+  {
+    "label": "DokuWiki"
+  },
+  {
+    "label": "Dotclear"
+  },
+  {
+    "label": "DoubleClick Ad Exchange (AdX)"
+  },
+  {
+    "label": "DoubleClick Campaign Manager (DCM)"
+  },
+  {
+    "label": "DoubleClick Floodlight"
+  },
+  {
+    "label": "DoubleClick for Publishers (DFP)"
+  },
+  {
+    "label": "DovetailWRP"
+  },
+  {
+    "label": "Doxygen"
+  },
+  {
+    "label": "DreamWeaver"
+  },
+  {
+    "label": "Drupal"
+  },
+  {
+    "label": "Drupal Commerce"
+  },
+  {
+    "label": "Dynamicweb"
+  },
+  {
+    "label": "Dynatrace"
+  },
+  {
+    "label": "EC-CUBE"
+  },
+  {
+    "label": "ELOG"
+  },
+  {
+    "label": "ELOG HTTP"
+  },
+  {
+    "label": "EPages"
+  },
+  {
+    "label": "EPiServer"
+  },
+  {
+    "label": "EPrints"
+  },
+  {
+    "label": "EdgeCast"
+  },
+  {
+    "label": "Elcodi"
+  },
+  {
+    "label": "Eleanor CMS"
+  },
+  {
+    "label": "Eloqua"
+  },
+  {
+    "label": "EmbedThis Appweb"
+  },
+  {
+    "label": "Ember.js"
+  },
+  {
+    "label": "Ensighten"
+  },
+  {
+    "label": "Enyo"
+  },
+  {
+    "label": "Epoch"
+  },
+  {
+    "label": "Epom"
+  },
+  {
+    "label": "Erlang"
+  },
+  {
+    "label": "Etherpad"
+  },
+  {
+    "label": "Exhibit"
+  },
+  {
+    "label": "Express"
+  },
+  {
+    "label": "ExpressionEngine"
+  },
+  {
+    "label": "ExtJS"
+  },
+  {
+    "label": "FAST ESP"
+  },
+  {
+    "label": "FAST Search for SharePoint"
+  },
+  {
+    "label": "FWP"
+  },
+  {
+    "label": "Facebook"
+  },
+  {
+    "label": "Fact Finder"
+  },
+  {
+    "label": "FancyBox"
+  },
+  {
+    "label": "Fastcommerce"
+  },
+  {
+    "label": "Fastly"
+  },
+  {
+    "label": "Fat-Free Framework"
+  },
+  {
+    "label": "Fbits"
+  },
+  {
+    "label": "Fedora"
+  },
+  {
+    "label": "Fingerprintjs"
+  },
+  {
+    "label": "Firebase"
+  },
+  {
+    "label": "Fireblade"
+  },
+  {
+    "label": "Flarum"
+  },
+  {
+    "label": "Flask"
+  },
+  {
+    "label": "Flat UI"
+  },
+  {
+    "label": "FlexCMP"
+  },
+  {
+    "label": "FlexSlider"
+  },
+  {
+    "label": "Flickity"
+  },
+  {
+    "label": "FluxBB"
+  },
+  {
+    "label": "Flyspray"
+  },
+  {
+    "label": "Font Awesome"
+  },
+  {
+    "label": "Fork CMS"
+  },
+  {
+    "label": "Fortune3"
+  },
+  {
+    "label": "Foswiki"
+  },
+  {
+    "label": "FreeBSD"
+  },
+  {
+    "label": "FreeTextBox"
+  },
+  {
+    "label": "Freespee"
+  },
+  {
+    "label": "Freshmarketer"
+  },
+  {
+    "label": "Froala Editor"
+  },
+  {
+    "label": "FrontPage"
+  },
+  {
+    "label": "Fusion Ads"
+  },
+  {
+    "label": "Future Shop"
+  },
+  {
+    "label": "G-WAN"
+  },
+  {
+    "label": "GX WebManager"
+  },
+  {
+    "label": "Gallery"
+  },
+  {
+    "label": "Gambio"
+  },
+  {
+    "label": "Gatsby"
+  },
+  {
+    "label": "Gauges"
+  },
+  {
+    "label": "Gazelle"
+  },
+  {
+    "label": "Gentoo"
+  },
+  {
+    "label": "Gerrit"
+  },
+  {
+    "label": "Get Satisfaction"
+  },
+  {
+    "label": "GetSimple CMS"
+  },
+  {
+    "label": "Ghost"
+  },
+  {
+    "label": "GitBook"
+  },
+  {
+    "label": "GitHub Pages"
+  },
+  {
+    "label": "GitLab"
+  },
+  {
+    "label": "GitLab CI"
+  },
+  {
+    "label": "Gitea"
+  },
+  {
+    "label": "Gitiles"
+  },
+  {
+    "label": "GlassFish"
+  },
+  {
+    "label": "Glyphicons"
+  },
+  {
+    "label": "Go"
+  },
+  {
+    "label": "GoAhead"
+  },
+  {
+    "label": "GoSquared"
+  },
+  {
+    "label": "GoStats"
+  },
+  {
+    "label": "Gogs"
+  },
+  {
+    "label": "Google AdSense"
+  },
+  {
+    "label": "Google Analytics"
+  },
+  {
+    "label": "Google Analytics Enhanced eCommerce"
+  },
+  {
+    "label": "Google App Engine"
+  },
+  {
+    "label": "Google Charts"
+  },
+  {
+    "label": "Google Cloud"
+  },
+  {
+    "label": "Google Code Prettify"
+  },
+  {
+    "label": "Google Font API"
+  },
+  {
+    "label": "Google Maps"
+  },
+  {
+    "label": "Google PageSpeed"
+  },
+  {
+    "label": "Google Plus"
+  },
+  {
+    "label": "Google Sites"
+  },
+  {
+    "label": "Google Tag Manager"
+  },
+  {
+    "label": "Google Wallet"
+  },
+  {
+    "label": "Google Web Server"
+  },
+  {
+    "label": "Google Web Toolkit"
+  },
+  {
+    "label": "Graffiti CMS"
+  },
+  {
+    "label": "Grav"
+  },
+  {
+    "label": "Gravatar"
+  },
+  {
+    "label": "Gravity Forms"
+  },
+  {
+    "label": "Gravity Insights"
+  },
+  {
+    "label": "Green Valley CMS"
+  },
+  {
+    "label": "HERE"
+  },
+  {
+    "label": "HHVM"
+  },
+  {
+    "label": "HP ChaiServer"
+  },
+  {
+    "label": "HP Compact Server"
+  },
+  {
+    "label": "HP ProCurve"
+  },
+  {
+    "label": "HP System Management"
+  },
+  {
+    "label": "HP iLO"
+  },
+  {
+    "label": "HTTP/2"
+  },
+  {
+    "label": "Haddock"
+  },
+  {
+    "label": "Hammer.js"
+  },
+  {
+    "label": "Handlebars"
+  },
+  {
+    "label": "Haravan"
+  },
+  {
+    "label": "Haskell"
+  },
+  {
+    "label": "HeadJS"
+  },
+  {
+    "label": "Heap"
+  },
+  {
+    "label": "Hello Bar"
+  },
+  {
+    "label": "Hexo"
+  },
+  {
+    "label": "Hiawatha"
+  },
+  {
+    "label": "Highcharts"
+  },
+  {
+    "label": "Highlight.js"
+  },
+  {
+    "label": "Highstock"
+  },
+  {
+    "label": "Hinza Advanced CMS"
+  },
+  {
+    "label": "Hippo"
+  },
+  {
+    "label": "Hogan.js"
+  },
+  {
+    "label": "Homeland"
+  },
+  {
+    "label": "Hotaru CMS"
+  },
+  {
+    "label": "Hotjar"
+  },
+  {
+    "label": "HubSpot"
+  },
+  {
+    "label": "Hugo"
+  },
+  {
+    "label": "Hybris"
+  },
+  {
+    "label": "IBM Coremetrics"
+  },
+  {
+    "label": "IBM HTTP Server"
+  },
+  {
+    "label": "IBM Tivoli Storage Manager"
+  },
+  {
+    "label": "IBM WebSphere Commerce"
+  },
+  {
+    "label": "IBM WebSphere Portal"
+  },
+  {
+    "label": "IIS"
+  },
+  {
+    "label": "INFOnline"
+  },
+  {
+    "label": "INTI"
+  },
+  {
+    "label": "IPB"
+  },
+  {
+    "label": "Ideasoft"
+  },
+  {
+    "label": "IdoSell Shop"
+  },
+  {
+    "label": "Immutable.js"
+  },
+  {
+    "label": "ImpressCMS"
+  },
+  {
+    "label": "ImpressPages"
+  },
+  {
+    "label": "InProces"
+  },
+  {
+    "label": "Incapsula"
+  },
+  {
+    "label": "Includable"
+  },
+  {
+    "label": "Indexhibit"
+  },
+  {
+    "label": "Indico"
+  },
+  {
+    "label": "Indy"
+  },
+  {
+    "label": "InfernoJS"
+  },
+  {
+    "label": "Infusionsoft"
+  },
+  {
+    "label": "Inspectlet"
+  },
+  {
+    "label": "InstantCMS"
+  },
+  {
+    "label": "Intel Active Management Technology"
+  },
+  {
+    "label": "IntenseDebate"
+  },
+  {
+    "label": "Intercom"
+  },
+  {
+    "label": "Intershop"
+  },
+  {
+    "label": "Invenio"
+  },
+  {
+    "label": "Inwemo"
+  },
+  {
+    "label": "Ionicons"
+  },
+  {
+    "label": "JAlbum"
+  },
+  {
+    "label": "JBoss Application Server"
+  },
+  {
+    "label": "JBoss Web"
+  },
+  {
+    "label": "JET Enterprise"
+  },
+  {
+    "label": "JS Charts"
+  },
+  {
+    "label": "JSEcoin"
+  },
+  {
+    "label": "JTL Shop"
+  },
+  {
+    "label": "Jahia DX"
+  },
+  {
+    "label": "Jalios"
+  },
+  {
+    "label": "Java"
+  },
+  {
+    "label": "Java Servlet"
+  },
+  {
+    "label": "JavaScript Infovis Toolkit"
+  },
+  {
+    "label": "JavaServer Faces"
+  },
+  {
+    "label": "JavaServer Pages"
+  },
+  {
+    "label": "Jekyll"
+  },
+  {
+    "label": "Jenkins"
+  },
+  {
+    "label": "Jetshop"
+  },
+  {
+    "label": "Jetty"
+  },
+  {
+    "label": "Jimdo"
+  },
+  {
+    "label": "Jirafe"
+  },
+  {
+    "label": "Jive"
+  },
+  {
+    "label": "JobberBase"
+  },
+  {
+    "label": "Joomla"
+  },
+  {
+    "label": "K2"
+  },
+  {
+    "label": "KISSmetrics"
+  },
+  {
+    "label": "Kajabi"
+  },
+  {
+    "label": "Kampyle"
+  },
+  {
+    "label": "Kamva"
+  },
+  {
+    "label": "Kemal"
+  },
+  {
+    "label": "Kendo UI"
+  },
+  {
+    "label": "Kentico CMS"
+  },
+  {
+    "label": "KeyCDN"
+  },
+  {
+    "label": "Kibana"
+  },
+  {
+    "label": "KineticJS"
+  },
+  {
+    "label": "Klarna Checkout"
+  },
+  {
+    "label": "Knockout.js"
+  },
+  {
+    "label": "Koa"
+  },
+  {
+    "label": "Koala Framework"
+  },
+  {
+    "label": "KobiMaster"
+  },
+  {
+    "label": "Koha"
+  },
+  {
+    "label": "Kohana"
+  },
+  {
+    "label": "Koken"
+  },
+  {
+    "label": "Kolibri CMS"
+  },
+  {
+    "label": "Komodo CMS"
+  },
+  {
+    "label": "Kontaktify"
+  },
+  {
+    "label": "Koobi"
+  },
+  {
+    "label": "Kooboo CMS"
+  },
+  {
+    "label": "Kotisivukone"
+  },
+  {
+    "label": "Kubernetes Dashboard"
+  },
+  {
+    "label": "LEPTON"
+  },
+  {
+    "label": "LabVIEW"
+  },
+  {
+    "label": "Laravel"
+  },
+  {
+    "label": "Laterpay"
+  },
+  {
+    "label": "Lazy.js"
+  },
+  {
+    "label": "Leaflet"
+  },
+  {
+    "label": "Less"
+  },
+  {
+    "label": "Liferay"
+  },
+  {
+    "label": "Lift"
+  },
+  {
+    "label": "LightMon Engine"
+  },
+  {
+    "label": "Lightbox"
+  },
+  {
+    "label": "Lightspeed eCom"
+  },
+  {
+    "label": "Lighty"
+  },
+  {
+    "label": "LimeSurvey"
+  },
+  {
+    "label": "LinkSmart"
+  },
+  {
+    "label": "Linkedin"
+  },
+  {
+    "label": "List.js"
+  },
+  {
+    "label": "LiteSpeed"
+  },
+  {
+    "label": "Lithium"
+  },
+  {
+    "label": "LiveAgent"
+  },
+  {
+    "label": "LiveChat"
+  },
+  {
+    "label": "LiveHelp"
+  },
+  {
+    "label": "LiveJournal"
+  },
+  {
+    "label": "LivePerson"
+  },
+  {
+    "label": "LiveStreet CMS"
+  },
+  {
+    "label": "Livefyre"
+  },
+  {
+    "label": "Liveinternet"
+  },
+  {
+    "label": "Locomotive"
+  },
+  {
+    "label": "Lodash"
+  },
+  {
+    "label": "Logitech Media Server"
+  },
+  {
+    "label": "Lotus Domino"
+  },
+  {
+    "label": "Lua"
+  },
+  {
+    "label": "Lucene"
+  },
+  {
+    "label": "Luigi’s Box"
+  },
+  {
+    "label": "M.R. Inc BoxyOS"
+  },
+  {
+    "label": "M.R. Inc SiteFrame"
+  },
+  {
+    "label": "M.R. Inc Webserver"
+  },
+  {
+    "label": "MHonArc"
+  },
+  {
+    "label": "MODX"
+  },
+  {
+    "label": "MYPAGE Platform"
+  },
+  {
+    "label": "MadAdsMedia"
+  },
+  {
+    "label": "Magento"
+  },
+  {
+    "label": "MailChimp"
+  },
+  {
+    "label": "MakeShopKorea"
+  },
+  {
+    "label": "Mambo"
+  },
+  {
+    "label": "MantisBT"
+  },
+  {
+    "label": "ManyContacts"
+  },
+  {
+    "label": "Marionette.js"
+  },
+  {
+    "label": "Marked"
+  },
+  {
+    "label": "Marketo"
+  },
+  {
+    "label": "Material Design Lite"
+  },
+  {
+    "label": "Materialize CSS"
+  },
+  {
+    "label": "MathJax"
+  },
+  {
+    "label": "Matomo"
+  },
+  {
+    "label": "Mattermost"
+  },
+  {
+    "label": "Mautic"
+  },
+  {
+    "label": "MaxCDN"
+  },
+  {
+    "label": "MaxSite CMS"
+  },
+  {
+    "label": "Mean.io"
+  },
+  {
+    "label": "MediaElement.js"
+  },
+  {
+    "label": "MediaTomb"
+  },
+  {
+    "label": "MediaWiki"
+  },
+  {
+    "label": "Medium"
+  },
+  {
+    "label": "Meebo"
+  },
+  {
+    "label": "Melis CMS V2"
+  },
+  {
+    "label": "Mermaid"
+  },
+  {
+    "label": "Meteor"
+  },
+  {
+    "label": "Methode"
+  },
+  {
+    "label": "Microsoft ASP.NET"
+  },
+  {
+    "label": "Microsoft Excel"
+  },
+  {
+    "label": "Microsoft HTTPAPI"
+  },
+  {
+    "label": "Microsoft PowerPoint"
+  },
+  {
+    "label": "Microsoft Publisher"
+  },
+  {
+    "label": "Microsoft SharePoint"
+  },
+  {
+    "label": "Microsoft Word"
+  },
+  {
+    "label": "Mietshop"
+  },
+  {
+    "label": "Milligram"
+  },
+  {
+    "label": "Minero.cc"
+  },
+  {
+    "label": "MiniBB"
+  },
+  {
+    "label": "MiniServ"
+  },
+  {
+    "label": "Mint"
+  },
+  {
+    "label": "Mixpanel"
+  },
+  {
+    "label": "MkDocs"
+  },
+  {
+    "label": "Mobify"
+  },
+  {
+    "label": "Mobirise"
+  },
+  {
+    "label": "MochiKit"
+  },
+  {
+    "label": "MochiWeb"
+  },
+  {
+    "label": "Modernizr"
+  },
+  {
+    "label": "Modified"
+  },
+  {
+    "label": "Moguta.CMS"
+  },
+  {
+    "label": "MoinMoin"
+  },
+  {
+    "label": "Mojolicious"
+  },
+  {
+    "label": "Mollom"
+  },
+  {
+    "label": "Moment Timezone"
+  },
+  {
+    "label": "Moment.js"
+  },
+  {
+    "label": "Mondo Media"
+  },
+  {
+    "label": "Monerominer"
+  },
+  {
+    "label": "MongoDB"
+  },
+  {
+    "label": "Mongrel"
+  },
+  {
+    "label": "Monkey HTTP Server"
+  },
+  {
+    "label": "Mono"
+  },
+  {
+    "label": "Mono.net"
+  },
+  {
+    "label": "MooTools"
+  },
+  {
+    "label": "Moodle"
+  },
+  {
+    "label": "Moon"
+  },
+  {
+    "label": "MotoCMS"
+  },
+  {
+    "label": "Mouse Flow"
+  },
+  {
+    "label": "Movable Type"
+  },
+  {
+    "label": "Moxa"
+  },
+  {
+    "label": "Mozard Suite"
+  },
+  {
+    "label": "Mura CMS"
+  },
+  {
+    "label": "Mustache"
+  },
+  {
+    "label": "MyBB"
+  },
+  {
+    "label": "MyBlogLog"
+  },
+  {
+    "label": "MySQL"
+  },
+  {
+    "label": "Mynetcap"
+  },
+  {
+    "label": "NEO - Omnichannel Commerce Platform"
+  },
+  {
+    "label": "NOIX"
+  },
+  {
+    "label": "NVD3"
+  },
+  {
+    "label": "Navegg"
+  },
+  {
+    "label": "Neos CMS"
+  },
+  {
+    "label": "Neos Flow"
+  },
+  {
+    "label": "Nepso"
+  },
+  {
+    "label": "Netlify"
+  },
+  {
+    "label": "Netmonitor"
+  },
+  {
+    "label": "Neto"
+  },
+  {
+    "label": "Netsuite"
+  },
+  {
+    "label": "Nette Framework"
+  },
+  {
+    "label": "New Relic"
+  },
+  {
+    "label": "Next.js"
+  },
+  {
+    "label": "NextGEN Gallery"
+  },
+  {
+    "label": "Nginx"
+  },
+  {
+    "label": "Node.js"
+  },
+  {
+    "label": "NodeBB"
+  },
+  {
+    "label": "Now"
+  },
+  {
+    "label": "OWL Carousel"
+  },
+  {
+    "label": "OXID eShop"
+  },
+  {
+    "label": "October CMS"
+  },
+  {
+    "label": "Octopress"
+  },
+  {
+    "label": "Odoo"
+  },
+  {
+    "label": "Olark"
+  },
+  {
+    "label": "OneAPM"
+  },
+  {
+    "label": "OneStat"
+  },
+  {
+    "label": "Open AdStream"
+  },
+  {
+    "label": "Open Classifieds"
+  },
+  {
+    "label": "Open Journal Systems"
+  },
+  {
+    "label": "Open Web Analytics"
+  },
+  {
+    "label": "Open eShop"
+  },
+  {
+    "label": "OpenCart"
+  },
+  {
+    "label": "OpenCms"
+  },
+  {
+    "label": "OpenGSE"
+  },
+  {
+    "label": "OpenGrok"
+  },
+  {
+    "label": "OpenLayers"
+  },
+  {
+    "label": "OpenNemas"
+  },
+  {
+    "label": "OpenResty"
+  },
+  {
+    "label": "OpenSSL"
+  },
+  {
+    "label": "OpenText Web Solutions"
+  },
+  {
+    "label": "OpenUI5"
+  },
+  {
+    "label": "OpenX"
+  },
+  {
+    "label": "Ophal"
+  },
+  {
+    "label": "Optimizely"
+  },
+  {
+    "label": "Oracle Application Server"
+  },
+  {
+    "label": "Oracle Commerce"
+  },
+  {
+    "label": "Oracle Commerce Cloud"
+  },
+  {
+    "label": "Oracle Dynamic Monitoring Service"
+  },
+  {
+    "label": "Oracle HTTP Server"
+  },
+  {
+    "label": "Oracle Recommendations On Demand"
+  },
+  {
+    "label": "Oracle Web Cache"
+  },
+  {
+    "label": "Orchard CMS"
+  },
+  {
+    "label": "Outbrain"
+  },
+  {
+    "label": "Outlook Web App"
+  },
+  {
+    "label": "PANSITE"
+  },
+  {
+    "label": "PDF.js"
+  },
+  {
+    "label": "PHP"
+  },
+  {
+    "label": "PHP-Fusion"
+  },
+  {
+    "label": "PHP-Nuke"
+  },
+  {
+    "label": "PHPDebugBar"
+  },
+  {
+    "label": "PHPoole"
+  },
+  {
+    "label": "Pagekit"
+  },
+  {
+    "label": "Pagevamp"
+  },
+  {
+    "label": "Paper.js"
+  },
+  {
+    "label": "Pardot"
+  },
+  {
+    "label": "Pars Elecom Portal"
+  },
+  {
+    "label": "Parse.ly"
+  },
+  {
+    "label": "Paths.js"
+  },
+  {
+    "label": "PayPal"
+  },
+  {
+    "label": "Pelican"
+  },
+  {
+    "label": "PencilBlue"
+  },
+  {
+    "label": "Pendo"
+  },
+  {
+    "label": "Percussion"
+  },
+  {
+    "label": "Perl"
+  },
+  {
+    "label": "Phabricator"
+  },
+  {
+    "label": "Phaser"
+  },
+  {
+    "label": "Phenomic"
+  },
+  {
+    "label": "Phusion Passenger"
+  },
+  {
+    "label": "Pimcore"
+  },
+  {
+    "label": "Pinterest"
+  },
+  {
+    "label": "Planet"
+  },
+  {
+    "label": "Play"
+  },
+  {
+    "label": "Plentymarkets"
+  },
+  {
+    "label": "Plesk"
+  },
+  {
+    "label": "Pligg"
+  },
+  {
+    "label": "Plone"
+  },
+  {
+    "label": "Plotly"
+  },
+  {
+    "label": "Po.st"
+  },
+  {
+    "label": "Polyfill"
+  },
+  {
+    "label": "Polymer"
+  },
+  {
+    "label": "Posterous"
+  },
+  {
+    "label": "PostgreSQL"
+  },
+  {
+    "label": "Powergap"
+  },
+  {
+    "label": "Prebid"
+  },
+  {
+    "label": "Prefix-Free"
+  },
+  {
+    "label": "PrestaShop"
+  },
+  {
+    "label": "Prism"
+  },
+  {
+    "label": "Project Wonderful"
+  },
+  {
+    "label": "ProjectPoi"
+  },
+  {
+    "label": "Projesoft"
+  },
+  {
+    "label": "Prototype"
+  },
+  {
+    "label": "Protovis"
+  },
+  {
+    "label": "Proximis Omnichannel"
+  },
+  {
+    "label": "Proximis Web to Store"
+  },
+  {
+    "label": "PubMatic"
+  },
+  {
+    "label": "Public CMS"
+  },
+  {
+    "label": "Pure CSS"
+  },
+  {
+    "label": "Pygments"
+  },
+  {
+    "label": "PyroCMS"
+  },
+  {
+    "label": "Python"
+  },
+  {
+    "label": "Quantcast"
+  },
+  {
+    "label": "Question2Answer"
+  },
+  {
+    "label": "Quick.CMS"
+  },
+  {
+    "label": "Quick.Cart"
+  },
+  {
+    "label": "Quill"
+  },
+  {
+    "label": "RBS Change"
+  },
+  {
+    "label": "RCMS"
+  },
+  {
+    "label": "RD Station"
+  },
+  {
+    "label": "RDoc"
+  },
+  {
+    "label": "RackCache"
+  },
+  {
+    "label": "RainLoop"
+  },
+  {
+    "label": "Rakuten DBCore"
+  },
+  {
+    "label": "Rakuten Digital Commerce"
+  },
+  {
+    "label": "Ramda"
+  },
+  {
+    "label": "Raphael"
+  },
+  {
+    "label": "Raspbian"
+  },
+  {
+    "label": "Raychat"
+  },
+  {
+    "label": "Rayo"
+  },
+  {
+    "label": "Rdf"
+  },
+  {
+    "label": "ReDoc"
+  },
+  {
+    "label": "React"
+  },
+  {
+    "label": "Red Hat"
+  },
+  {
+    "label": "Reddit"
+  },
+  {
+    "label": "Redmine"
+  },
+  {
+    "label": "Reinvigorate"
+  },
+  {
+    "label": "RequireJS"
+  },
+  {
+    "label": "Resin"
+  },
+  {
+    "label": "Reveal.js"
+  },
+  {
+    "label": "Revel"
+  },
+  {
+    "label": "Revslider"
+  },
+  {
+    "label": "Rickshaw"
+  },
+  {
+    "label": "RightJS"
+  },
+  {
+    "label": "Riot"
+  },
+  {
+    "label": "RiteCMS"
+  },
+  {
+    "label": "Roadiz CMS"
+  },
+  {
+    "label": "Robin"
+  },
+  {
+    "label": "RockRMS"
+  },
+  {
+    "label": "RoundCube"
+  },
+  {
+    "label": "Rubicon Project"
+  },
+  {
+    "label": "Ruby"
+  },
+  {
+    "label": "Ruby on Rails"
+  },
+  {
+    "label": "Ruxit"
+  },
+  {
+    "label": "RxJS"
+  },
+  {
+    "label": "S.Builder"
+  },
+  {
+    "label": "SAP"
+  },
+  {
+    "label": "SDL Tridion"
+  },
+  {
+    "label": "Sentry"
+  },
+  {
+    "label": "SIMsite"
+  },
+  {
+    "label": "SMF"
+  },
+  {
+    "label": "SOBI 2"
+  },
+  {
+    "label": "SPDY"
+  },
+  {
+    "label": "SPIP"
+  },
+  {
+    "label": "SQL Buddy"
+  },
+  {
+    "label": "SQLite"
+  },
+  {
+    "label": "SUSE"
+  },
+  {
+    "label": "SWFObject"
+  },
+  {
+    "label": "Saia PCD"
+  },
+  {
+    "label": "Sails.js"
+  },
+  {
+    "label": "Salesforce"
+  },
+  {
+    "label": "Salesforce Commerce Cloud"
+  },
+  {
+    "label": "Sarka-SPIP"
+  },
+  {
+    "label": "Sazito"
+  },
+  {
+    "label": "Scala"
+  },
+  {
+    "label": "Scholica"
+  },
+  {
+    "label": "Scientific Linux"
+  },
+  {
+    "label": "SeamlessCMS"
+  },
+  {
+    "label": "Segment"
+  },
+  {
+    "label": "Select2"
+  },
+  {
+    "label": "Semantic-ui"
+  },
+  {
+    "label": "Sencha Touch"
+  },
+  {
+    "label": "Serendipity"
+  },
+  {
+    "label": "Shadow"
+  },
+  {
+    "label": "Shapecss"
+  },
+  {
+    "label": "ShareThis"
+  },
+  {
+    "label": "ShellInABox"
+  },
+  {
+    "label": "ShinyStat"
+  },
+  {
+    "label": "Shopalize"
+  },
+  {
+    "label": "Shopatron"
+  },
+  {
+    "label": "Shopcada"
+  },
+  {
+    "label": "Shoper"
+  },
+  {
+    "label": "Shopery"
+  },
+  {
+    "label": "Shopfa"
+  },
+  {
+    "label": "Shopify"
+  },
+  {
+    "label": "Shoptet"
+  },
+  {
+    "label": "Shopware"
+  },
+  {
+    "label": "Signal"
+  },
+  {
+    "label": "Silva"
+  },
+  {
+    "label": "SilverStripe"
+  },
+  {
+    "label": "SimpleHTTP"
+  },
+  {
+    "label": "Simplébo"
+  },
+  {
+    "label": "Site Meter"
+  },
+  {
+    "label": "SiteCatalyst"
+  },
+  {
+    "label": "SiteEdit"
+  },
+  {
+    "label": "Sitecore"
+  },
+  {
+    "label": "Sitefinity"
+  },
+  {
+    "label": "Sivuviidakko"
+  },
+  {
+    "label": "Sizmek"
+  },
+  {
+    "label": "Slick"
+  },
+  {
+    "label": "Slimbox"
+  },
+  {
+    "label": "Slimbox 2"
+  },
+  {
+    "label": "Smart Ad Server"
+  },
+  {
+    "label": "SmartSite"
+  },
+  {
+    "label": "Smartstore"
+  },
+  {
+    "label": "Snap"
+  },
+  {
+    "label": "Snap.svg"
+  },
+  {
+    "label": "Snoobi"
+  },
+  {
+    "label": "SobiPro"
+  },
+  {
+    "label": "Socket.io"
+  },
+  {
+    "label": "SoftTr"
+  },
+  {
+    "label": "Solodev"
+  },
+  {
+    "label": "Solr"
+  },
+  {
+    "label": "Solusquare OmniCommerce Cloud"
+  },
+  {
+    "label": "Solve Media"
+  },
+  {
+    "label": "SonarQubes"
+  },
+  {
+    "label": "SoundManager"
+  },
+  {
+    "label": "Sparql"
+  },
+  {
+    "label": "Sphinx"
+  },
+  {
+    "label": "SpiderControl iniNet"
+  },
+  {
+    "label": "SpinCMS"
+  },
+  {
+    "label": "Splunk"
+  },
+  {
+    "label": "Splunkd"
+  },
+  {
+    "label": "Spree"
+  },
+  {
+    "label": "Sqreen"
+  },
+  {
+    "label": "Squarespace"
+  },
+  {
+    "label": "SquirrelMail"
+  },
+  {
+    "label": "Squiz Matrix"
+  },
+  {
+    "label": "Stackla"
+  },
+  {
+    "label": "Starlet"
+  },
+  {
+    "label": "Statcounter"
+  },
+  {
+    "label": "Store Systems"
+  },
+  {
+    "label": "Storeden"
+  },
+  {
+    "label": "Storyblok"
+  },
+  {
+    "label": "Strapdown.js"
+  },
+  {
+    "label": "Strato"
+  },
+  {
+    "label": "Stripe"
+  },
+  {
+    "label": "SublimeVideo"
+  },
+  {
+    "label": "Subrion"
+  },
+  {
+    "label": "Sucuri"
+  },
+  {
+    "label": "Sulu"
+  },
+  {
+    "label": "SumoMe"
+  },
+  {
+    "label": "SunOS"
+  },
+  {
+    "label": "Supersized"
+  },
+  {
+    "label": "Svbtle"
+  },
+  {
+    "label": "SweetAlert"
+  },
+  {
+    "label": "SweetAlert2"
+  },
+  {
+    "label": "Swiftlet"
+  },
+  {
+    "label": "Swiftype"
+  },
+  {
+    "label": "Symfony"
+  },
+  {
+    "label": "Sympa"
+  },
+  {
+    "label": "Synology DiskStation"
+  },
+  {
+    "label": "SyntaxHighlighter"
+  },
+  {
+    "label": "TWiki"
+  },
+  {
+    "label": "TYPO3 CMS"
+  },
+  {
+    "label": "Taiga"
+  },
+  {
+    "label": "Tawk.to"
+  },
+  {
+    "label": "Tealeaf"
+  },
+  {
+    "label": "Tealium"
+  },
+  {
+    "label": "TeamCity"
+  },
+  {
+    "label": "Telescope"
+  },
+  {
+    "label": "Tengine"
+  },
+  {
+    "label": "Textalk"
+  },
+  {
+    "label": "Textpattern CMS"
+  },
+  {
+    "label": "Thelia"
+  },
+  {
+    "label": "ThinkPHP"
+  },
+  {
+    "label": "Ticimax"
+  },
+  {
+    "label": "Tictail"
+  },
+  {
+    "label": "TiddlyWiki"
+  },
+  {
+    "label": "Tiki Wiki CMS Groupware"
+  },
+  {
+    "label": "Tilda"
+  },
+  {
+    "label": "Timeplot"
+  },
+  {
+    "label": "TinyMCE"
+  },
+  {
+    "label": "Titan"
+  },
+  {
+    "label": "TomatoCart"
+  },
+  {
+    "label": "TornadoServer"
+  },
+  {
+    "label": "TotalCode"
+  },
+  {
+    "label": "Trac"
+  },
+  {
+    "label": "TrackJs"
+  },
+  {
+    "label": "Transifex"
+  },
+  {
+    "label": "Translucide"
+  },
+  {
+    "label": "Tray"
+  },
+  {
+    "label": "Tumblr"
+  },
+  {
+    "label": "TweenMax"
+  },
+  {
+    "label": "Twilight CMS"
+  },
+  {
+    "label": "TwistPHP"
+  },
+  {
+    "label": "TwistedWeb"
+  },
+  {
+    "label": "Twitter"
+  },
+  {
+    "label": "Twitter Emoji (Twemoji)"
+  },
+  {
+    "label": "Twitter Flight"
+  },
+  {
+    "label": "Twitter typeahead.js"
+  },
+  {
+    "label": "TypePad"
+  },
+  {
+    "label": "Typecho"
+  },
+  {
+    "label": "Typekit"
+  },
+  {
+    "label": "UIKit"
+  },
+  {
+    "label": "UMI.CMS"
+  },
+  {
+    "label": "UNIX"
+  },
+  {
+    "label": "Ubercart"
+  },
+  {
+    "label": "Ubuntu"
+  },
+  {
+    "label": "UltraCart"
+  },
+  {
+    "label": "Umbraco"
+  },
+  {
+    "label": "Unbounce"
+  },
+  {
+    "label": "Underscore.js"
+  },
+  {
+    "label": "Usabilla"
+  },
+  {
+    "label": "UserEngage"
+  },
+  {
+    "label": "UserGuiding"
+  },
+  {
+    "label": "UserLike"
+  },
+  {
+    "label": "UserRules"
+  },
+  {
+    "label": "UserVoice"
+  },
+  {
+    "label": "Ushahidi"
+  },
+  {
+    "label": "VIVVO"
+  },
+  {
+    "label": "VP-ASP"
+  },
+  {
+    "label": "VTEX Enterprise"
+  },
+  {
+    "label": "VTEX Integrated Store"
+  },
+  {
+    "label": "Vaadin"
+  },
+  {
+    "label": "Vanilla"
+  },
+  {
+    "label": "Varnish"
+  },
+  {
+    "label": "Venda"
+  },
+  {
+    "label": "Veoxa"
+  },
+  {
+    "label": "VideoJS"
+  },
+  {
+    "label": "VigLink"
+  },
+  {
+    "label": "Vigbo"
+  },
+  {
+    "label": "Vignette"
+  },
+  {
+    "label": "Vimeo"
+  },
+  {
+    "label": "VirtueMart"
+  },
+  {
+    "label": "Virtuoso"
+  },
+  {
+    "label": "Visual WebGUI"
+  },
+  {
+    "label": "Visual Website Optimizer"
+  },
+  {
+    "label": "VisualPath"
+  },
+  {
+    "label": "Volusion"
+  },
+  {
+    "label": "Vue.js"
+  },
+  {
+    "label": "W3 Total Cache"
+  },
+  {
+    "label": "W3Counter"
+  },
+  {
+    "label": "WEBXPAY"
+  },
+  {
+    "label": "WHMCS"
+  },
+  {
+    "label": "WP Rocket"
+  },
+  {
+    "label": "Warp"
+  },
+  {
+    "label": "Web Optimizer"
+  },
+  {
+    "label": "Web2py"
+  },
+  {
+    "label": "WebGUI"
+  },
+  {
+    "label": "WebPublisher"
+  },
+  {
+    "label": "WebSite X5"
+  },
+  {
+    "label": "Webdev"
+  },
+  {
+    "label": "Webix"
+  },
+  {
+    "label": "Webmine"
+  },
+  {
+    "label": "Webs"
+  },
+  {
+    "label": "WebsPlanet"
+  },
+  {
+    "label": "Websale"
+  },
+  {
+    "label": "WebsiteBaker"
+  },
+  {
+    "label": "Webtrekk"
+  },
+  {
+    "label": "Webtrends"
+  },
+  {
+    "label": "Weebly"
+  },
+  {
+    "label": "Wikinggruppen"
+  },
+  {
+    "label": "Wikispaces"
+  },
+  {
+    "label": "WikkaWiki"
+  },
+  {
+    "label": "Windows CE"
+  },
+  {
+    "label": "Windows Server"
+  },
+  {
+    "label": "Wink"
+  },
+  {
+    "label": "Winstone Servlet Container"
+  },
+  {
+    "label": "Wix"
+  },
+  {
+    "label": "Wolf CMS"
+  },
+  {
+    "label": "Woltlab Community Framework"
+  },
+  {
+    "label": "WooCommerce"
+  },
+  {
+    "label": "Woopra"
+  },
+  {
+    "label": "Woosa"
+  },
+  {
+    "label": "WordPress"
+  },
+  {
+    "label": "WordPress Super Cache"
+  },
+  {
+    "label": "Wowza Media Server"
+  },
+  {
+    "label": "X-Cart"
+  },
+  {
+    "label": "XAMPP"
+  },
+  {
+    "label": "XMB"
+  },
+  {
+    "label": "XOOPS"
+  },
+  {
+    "label": "XRegExp"
+  },
+  {
+    "label": "XWiki"
+  },
+  {
+    "label": "Xajax"
+  },
+  {
+    "label": "Xanario"
+  },
+  {
+    "label": "XenForo"
+  },
+  {
+    "label": "Xeora"
+  },
+  {
+    "label": "Xitami"
+  },
+  {
+    "label": "Xonic"
+  },
+  {
+    "label": "XpressEngine"
+  },
+  {
+    "label": "YUI"
+  },
+  {
+    "label": "YUI Doc"
+  },
+  {
+    "label": "YaBB"
+  },
+  {
+    "label": "Yahoo Advertising"
+  },
+  {
+    "label": "Yahoo! Ecommerce"
+  },
+  {
+    "label": "Yahoo! Tag Manager"
+  },
+  {
+    "label": "Yahoo! Web Analytics"
+  },
+  {
+    "label": "Yandex.Direct"
+  },
+  {
+    "label": "Yandex.Metrika"
+  },
+  {
+    "label": "Yaws"
+  },
+  {
+    "label": "Yieldlab"
+  },
+  {
+    "label": "Yii"
+  },
+  {
+    "label": "Yoast SEO"
+  },
+  {
+    "label": "YouTrack"
+  },
+  {
+    "label": "YouTube"
+  },
+  {
+    "label": "ZK"
+  },
+  {
+    "label": "ZURB Foundation"
+  },
+  {
+    "label": "Zabbix"
+  },
+  {
+    "label": "Zanox"
+  },
+  {
+    "label": "Zen Cart"
+  },
+  {
+    "label": "Zend"
+  },
+  {
+    "label": "Zendesk Chat"
+  },
+  {
+    "label": "Zenfolio"
+  },
+  {
+    "label": "Zepto"
+  },
+  {
+    "label": "Zeuscart"
+  },
+  {
+    "label": "Zinnia"
+  },
+  {
+    "label": "Zone.js"
+  },
+  {
+    "label": "Zope"
+  },
+  {
+    "label": "a-blog cms"
+  },
+  {
+    "label": "actionhero.js"
+  },
+  {
+    "label": "amCharts"
+  },
+  {
+    "label": "animate.css"
+  },
+  {
+    "label": "basket.js"
+  },
+  {
+    "label": "cPanel"
+  },
+  {
+    "label": "cgit"
+  },
+  {
+    "label": "comScore"
+  },
+  {
+    "label": "debut"
+  },
+  {
+    "label": "deepMiner"
+  },
+  {
+    "label": "e107"
+  },
+  {
+    "label": "eSyndiCat"
+  },
+  {
+    "label": "eZ Publish"
+  },
+  {
+    "label": "ef.js"
+  },
+  {
+    "label": "enduro.js"
+  },
+  {
+    "label": "git"
+  },
+  {
+    "label": "gitlist"
+  },
+  {
+    "label": "gitweb"
+  },
+  {
+    "label": "govCMS"
+  },
+  {
+    "label": "gunicorn"
+  },
+  {
+    "label": "hapi.js"
+  },
+  {
+    "label": "iCongo"
+  },
+  {
+    "label": "iPresta"
+  },
+  {
+    "label": "iWeb"
+  },
+  {
+    "label": "ikiwiki"
+  },
+  {
+    "label": "imperia CMS"
+  },
+  {
+    "label": "io4 CMS"
+  },
+  {
+    "label": "ip-label"
+  },
+  {
+    "label": "jQTouch"
+  },
+  {
+    "label": "jQuery"
+  },
+  {
+    "label": "jQuery Migrate"
+  },
+  {
+    "label": "jQuery Mobile"
+  },
+  {
+    "label": "jQuery Sparklines"
+  },
+  {
+    "label": "jQuery UI"
+  },
+  {
+    "label": "jqPlot"
+  },
+  {
+    "label": "libwww-perl-daemon"
+  },
+  {
+    "label": "lighttpd"
+  },
+  {
+    "label": "math.js"
+  },
+  {
+    "label": "mini_httpd"
+  },
+  {
+    "label": "mod_auth_pam"
+  },
+  {
+    "label": "mod_dav"
+  },
+  {
+    "label": "mod_fastcgi"
+  },
+  {
+    "label": "mod_jk"
+  },
+  {
+    "label": "mod_perl"
+  },
+  {
+    "label": "mod_python"
+  },
+  {
+    "label": "mod_rack"
+  },
+  {
+    "label": "mod_rails"
+  },
+  {
+    "label": "mod_ssl"
+  },
+  {
+    "label": "mod_wsgi"
+  },
+  {
+    "label": "nopCommerce"
+  },
+  {
+    "label": "openEngine"
+  },
+  {
+    "label": "osCSS"
+  },
+  {
+    "label": "osCommerce"
+  },
+  {
+    "label": "osTicket"
+  },
+  {
+    "label": "otrs"
+  },
+  {
+    "label": "ownCloud"
+  },
+  {
+    "label": "papaya CMS"
+  },
+  {
+    "label": "particles.js"
+  },
+  {
+    "label": "phpAlbum"
+  },
+  {
+    "label": "phpBB"
+  },
+  {
+    "label": "phpCMS"
+  },
+  {
+    "label": "phpDocumentor"
+  },
+  {
+    "label": "phpMyAdmin"
+  },
+  {
+    "label": "phpPgAdmin"
+  },
+  {
+    "label": "phpSQLiteCMS"
+  },
+  {
+    "label": "phpliteadmin"
+  },
+  {
+    "label": "phpwind"
+  },
+  {
+    "label": "pirobase CMS"
+  },
+  {
+    "label": "prettyPhoto"
+  },
+  {
+    "label": "punBB"
+  },
+  {
+    "label": "reCAPTCHA"
+  },
+  {
+    "label": "sIFR"
+  },
+  {
+    "label": "sNews"
+  },
+  {
+    "label": "script.aculo.us"
+  },
+  {
+    "label": "scrollreveal"
+  },
+  {
+    "label": "shine.js"
+  },
+  {
+    "label": "styled-components"
+  },
+  {
+    "label": "swift.engine"
+  },
+  {
+    "label": "three.js"
+  },
+  {
+    "label": "thttpd"
+  },
+  {
+    "label": "total.js"
+  },
+  {
+    "label": "uCore"
+  },
+  {
+    "label": "uCoz"
+  },
+  {
+    "label": "uKnowva"
+  },
+  {
+    "label": "vBulletin"
+  },
+  {
+    "label": "vibecommerce"
+  },
+  {
+    "label": "Virgool"
+  },
+  {
+    "label": "webEdition"
+  },
+  {
+    "label": "webpack"
+  },
+  {
+    "label": "parcel"
+  },
+  {
+    "label": "wpCache"
+  },
+  {
+    "label": "xCharts"
+  },
+  {
+    "label": "xtCommerce"
+  }
+]
